@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+.next/
+dist/
+.claude/
+.agents/
+.codestudio/
+skills/
+*skills-lock.json
+.local_gitignore
+
+# Firebase
+firebase-service-account.json
+mobile/google-services.json
